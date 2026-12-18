@@ -1,0 +1,7 @@
+# 3D models and HDRs are not distributed (size + licensing)
+assets/models/*
+assets/hdr/*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

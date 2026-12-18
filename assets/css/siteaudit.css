@@ -1,0 +1,150 @@
+/* Dimov Site Audit: portfolio chapter, live "try it" band and case study. */
+
+/* ---------- Homepage chapter 08 ---------- */
+.v3-project[data-project="08"]{--chapter-accent:#ff7a3d}
+.audit-media{background:radial-gradient(circle at 72% 12%,#3a2418,#140f0c 48%,#080706 82%)}
+.audit-before,.audit-after,.audit-phone{position:absolute;margin:0;overflow:hidden;border:1px solid rgba(255,255,255,.15);box-shadow:0 22px 56px rgba(0,0,0,.42)}
+.audit-before img,.audit-after img,.audit-phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.audit-before{left:4%;top:7%;width:42%;height:40%;border-radius:16px;filter:saturate(.75) brightness(.82);transform:translateY(var(--layer-offset,0px)) rotate(-3deg)}
+.audit-after{right:3%;top:16%;width:66%;height:58%;border-radius:18px;z-index:3;transform:translateY(var(--layer-offset,0px)) rotate(1.5deg)}
+.audit-phone{left:6%;bottom:-4%;width:22%;height:56%;border-radius:24px;padding:4px;background:#0a0b0d;z-index:5;transform:translateY(var(--layer-offset,0px)) rotate(-4deg)}
+.audit-phone img{border-radius:19px}
+.audit-tag{position:absolute;z-index:6;font:800 8px "Manrope";letter-spacing:.14em;padding:7px 10px;border-radius:999px;background:rgba(12,10,9,.86);border:1px solid rgba(255,255,255,.16);color:#d5d0cb;backdrop-filter:blur(10px)}
+.audit-tag.t-before{left:6%;top:9%}
+.audit-tag.t-after{right:5%;top:18%;color:#fff;border-color:rgba(255,122,61,.55)}
+.audit-score{position:absolute;z-index:7;right:7%;bottom:7%;display:flex;align-items:center;gap:12px;padding:12px 16px 12px 12px;border-radius:16px;background:rgba(14,11,9,.88);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(12px);transform:translateY(var(--layer-offset,0px))}
+.audit-score b{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:800 15px "Manrope";color:#fff;background:conic-gradient(#ff7a3d 0 38%,rgba(255,255,255,.12) 38% 100%);position:relative}
+.audit-score b:before{content:"";position:absolute;inset:4px;border-radius:50%;background:#15100d}
+.audit-score b span{position:relative}
+.audit-score small{display:block;font:800 7px "Manrope";letter-spacing:.14em;color:#8d857e}
+.audit-score strong{display:block;font:700 13px "Manrope";color:#f4f0ec;margin-top:3px}
+.portfolio-v3 .audit-before,.portfolio-v3 .audit-after,.portfolio-v3 .audit-phone{box-shadow:0 18px 46px rgba(0,0,0,.3)}
+
+/* ---------- Live audit band (homepage + case study) ---------- */
+.audit-live{padding:130px 0;background:radial-gradient(circle at 85% 0%,rgba(255,122,61,.13),transparent 40%),#0b0a09;border-top:1px solid rgba(255,255,255,.07);position:relative;overflow:hidden}
+.audit-live-grid{display:grid;grid-template-columns:180px 1fr;gap:70px;align-items:start}
+.audit-live h2{font:800 clamp(48px,6.4vw,96px)/.9 "Manrope";letter-spacing:-.065em;margin:0;color:#f4f3ef}
+.audit-live h2 em{font-style:normal;color:#ff7a3d}
+.audit-live-lead{color:#9b958f;font-size:17px;line-height:1.7;max-width:600px;margin:26px 0 38px}
+.audit-form{display:flex;gap:8px;max-width:640px;padding:8px;border-radius:18px;background:#16120f;border:1px solid rgba(255,255,255,.12);transition:border-color .25s,box-shadow .25s}
+.audit-form:focus-within{border-color:rgba(255,122,61,.6);box-shadow:0 0 0 4px rgba(255,122,61,.12)}
+.audit-form input[type=text]{flex:1;min-width:0;background:transparent;border:0;outline:0;color:#f4f3ef;font:500 17px "DM Sans";padding:0 14px}
+.audit-form input::placeholder{color:#6f6862}
+.audit-form button{border:0;cursor:pointer;border-radius:12px;padding:16px 22px;background:#ff7a3d;color:#160b05;font:800 13px "Manrope";letter-spacing:.02em;white-space:nowrap;transition:transform .2s,background .2s}
+.audit-form button:hover{background:#ff9160;transform:translateY(-1px)}
+.audit-own{display:flex;gap:10px;align-items:flex-start;margin-top:16px;color:#8e8781;font-size:13px;line-height:1.5;max-width:640px;cursor:pointer}
+.audit-own input{accent-color:#ff7a3d;width:16px;height:16px;margin-top:1px;flex:none}
+.audit-points{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;color:#7d7671;font:700 9px "Manrope";letter-spacing:.13em}
+.audit-points span:before{content:"✓ ";color:#ff7a3d}
+.audit-live-links{display:flex;flex-wrap:wrap;gap:26px;margin-top:40px}
+.audit-live-links a{font:800 12px "Manrope";color:#d8d2cc;border-bottom:1px solid rgba(255,255,255,.22);padding-bottom:7px}
+.audit-live-links a b{color:#ff7a3d;margin-left:16px}
+.audit-form-error{display:none;margin-top:12px;color:#ff9b77;font-size:13px}
+.audit-form-error.show{display:block}
+
+/* ---------- Case study ---------- */
+.siteaudit-case{--case-accent:#ff7a3d;--case-accent-rgb:255,122,61}
+.sa-hero-stage{height:650px}
+.sa-report-frame,.sa-after-frame{position:absolute;margin:0;overflow:hidden;border:1px solid rgba(255,255,255,.16);border-radius:22px;background:#111;box-shadow:0 45px 110px rgba(0,0,0,.55);transition:transform .22s ease-out;will-change:transform}
+.sa-report-frame{width:70%;left:0;top:40px;height:520px;transform:rotateY(-5deg) rotateX(2deg) translate3d(var(--screen-x,0),var(--screen-y,0),0)}
+.sa-report-frame img,.sa-after-frame img{display:block;width:100%}
+.sa-after-frame{width:62%;right:-4%;bottom:30px;z-index:3;transform:rotate(2deg) translate3d(var(--screen-x,0),var(--screen-y,0),40px)}
+.sa-phone-frame{position:absolute;margin:0;left:46%;top:8px;width:150px;height:320px;padding:6px;border-radius:26px;background:#0b0b0d;border:1px solid rgba(255,255,255,.2);box-shadow:0 35px 80px rgba(0,0,0,.6);z-index:4;overflow:hidden;transform:rotate(4deg) translate3d(var(--screen-x,0),var(--screen-y,0),60px);transition:transform .22s ease-out}
+.sa-phone-frame img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:20px;display:block}
+.siteaudit-case .case-float-a{left:-8px;bottom:48px}.siteaudit-case .case-float-b{right:-8px;top:24px}
+.sa-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.sa-btn{display:inline-flex;align-items:center;gap:12px;border-radius:999px;padding:15px 22px;font:800 13px "Manrope";border:1px solid rgba(255,255,255,.18);color:#f3f1ee;transition:.25s}
+.sa-btn:hover{border-color:rgba(255,122,61,.6)}
+.sa-btn.primary{background:#ff7a3d;border-color:#ff7a3d;color:#170b05}
+.sa-btn.primary:hover{background:#ff9160}
+
+/* Before / after compare */
+.sa-compare-section{padding:40px 0 150px}
+.sa-compare{position:relative;aspect-ratio:16/10;border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 40px 100px rgba(0,0,0,.45);background:#0d0d0f;user-select:none;touch-action:pan-y;--pos:50%}
+.sa-compare figure{position:absolute;inset:0;margin:0}
+.sa-compare img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;pointer-events:none}
+.sa-compare .sa-after-layer{clip-path:inset(0 0 0 var(--pos))}
+.sa-compare-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:#ff7a3d;box-shadow:0 0 22px rgba(255,122,61,.6);pointer-events:none;z-index:3}
+.sa-compare-handle:after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:#ff7a3d;color:#160b05;display:grid;place-items:center;font:800 18px/1 "Manrope";letter-spacing:.1em;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.sa-compare input[type=range]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4;margin:0}
+.sa-compare-label{position:absolute;z-index:2;top:18px;font:800 9px "Manrope";letter-spacing:.15em;padding:9px 12px;border-radius:999px;background:rgba(8,8,10,.82);color:#fff;border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(10px)}
+.sa-compare-label.l-before{left:18px}.sa-compare-label.l-after{right:18px;border-color:rgba(255,122,61,.6)}
+.sa-compare-notes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.sa-compare-notes article{border:1px solid rgba(255,255,255,.09);background:#0e1013;border-radius:18px;padding:22px}
+.sa-compare-notes span{color:var(--case-accent);font-size:9px;letter-spacing:.15em}
+.sa-compare-notes strong{display:block;font:700 18px "Manrope";margin:12px 0 6px}
+.sa-compare-notes p{margin:0;color:#8f959e;font-size:13px;line-height:1.6}
+
+/* Screens */
+.sa-shot{margin:44px 0 0;border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:#f4f1ec;box-shadow:0 34px 90px rgba(0,0,0,.4);transform:translateY(var(--case-scroll-shift,0px));will-change:transform}
+.sa-shot img{display:block;width:100%}
+.sa-shot figcaption{background:#0e1013;color:#8f959e;font-size:12px;padding:14px 18px;border-top:1px solid rgba(255,255,255,.08)}
+.sa-report-split{display:grid;grid-template-columns:1fr 250px;gap:22px;align-items:start;margin-top:44px}
+.sa-report-split .sa-shot{margin:0;max-height:760px}
+.sa-report-split .sa-shot img{height:700px;object-fit:cover;object-position:top}
+.sa-report-phone{margin:0;padding:6px;border-radius:30px;background:#0b0b0d;border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 80px rgba(0,0,0,.5);height:520px;overflow:hidden;position:sticky;top:120px}
+.sa-report-phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:24px;display:block}
+
+.sa-pipeline{display:grid;gap:10px;margin-top:40px;counter-reset:step}
+.sa-pipeline article{display:grid;grid-template-columns:54px 1fr auto;gap:18px;align-items:center;border:1px solid rgba(255,255,255,.09);background:#0e1013;border-radius:18px;padding:18px 22px;position:relative}
+.sa-pipeline article:before{counter-increment:step;content:counter(step,decimal-leading-zero);width:42px;height:42px;border-radius:12px;display:grid;place-items:center;border:1px solid rgba(255,122,61,.4);color:var(--case-accent);font:800 12px "Manrope"}
+.sa-pipeline strong{display:block;font:700 18px "Manrope"}
+.sa-pipeline p{margin:4px 0 0;color:#8f959e;font-size:13px;line-height:1.55}
+.sa-pipeline em{font-style:normal;font:800 8px "Manrope";letter-spacing:.13em;color:#7b828c;border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:7px 10px;white-space:nowrap}
+
+.sa-scroll-page{margin-top:44px;height:620px;border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.12);position:relative;box-shadow:0 34px 90px rgba(0,0,0,.4);background:#fff}
+.sa-scroll-page img{display:block;width:100%;transform:translateY(0);transition:transform 7s cubic-bezier(.45,.05,.35,1)}
+.sa-scroll-page:hover img,.sa-scroll-page:focus-within img{transform:translateY(calc(-100% + 620px))}
+.sa-scroll-page span{position:absolute;right:16px;bottom:16px;font:800 9px "Manrope";letter-spacing:.14em;padding:9px 12px;border-radius:999px;background:rgba(8,8,10,.85);color:#fff;transition:opacity .3s}
+.sa-scroll-page:hover span{opacity:0}
+
+.sa-tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.sa-tier-grid article{border:1px solid rgba(255,255,255,.09);background:#0e1013;border-radius:18px;padding:22px}
+.sa-tier-grid article.hot{border-color:rgba(255,122,61,.45);background:linear-gradient(160deg,rgba(255,122,61,.10),#0e1013 60%)}
+.sa-tier-grid small{font:800 9px "Manrope";letter-spacing:.14em;color:var(--case-accent)}
+.sa-tier-grid strong{display:block;font:800 34px "Manrope";letter-spacing:-.04em;margin:10px 0 6px}
+.sa-tier-grid p{margin:0;color:#8f959e;font-size:13px;line-height:1.6}
+
+.siteaudit-case .audit-live{border-top:1px solid rgba(255,255,255,.08)}
+
+@media(max-width:980px){
+  .audit-live-grid{grid-template-columns:1fr;gap:18px}
+  .sa-hero-stage{height:600px}
+  .sa-compare-notes,.sa-tier-grid{grid-template-columns:1fr}
+  .sa-report-split{grid-template-columns:1fr}
+  .sa-report-phone{display:none}
+}
+@media(max-width:720px){
+  .audit-before{width:52%;height:34%;left:2%}
+  .audit-after{width:84%;height:50%;right:2%;top:24%}
+  .audit-phone{width:30%;height:50%;left:3%}
+  .audit-score{right:4%;bottom:5%;padding:9px 12px 9px 9px}
+  .audit-score b{width:36px;height:36px;font-size:12px}
+  .audit-tag{font-size:6px}
+  .audit-live{padding:90px 0}
+  .audit-live h2{font-size:50px}
+  .audit-form{flex-direction:column}
+  .audit-form input[type=text]{padding:14px}
+  .sa-hero-stage{height:480px}
+  .sa-report-frame{width:100%;height:380px;top:30px}
+  .sa-after-frame{width:82%;right:-4%;bottom:20px}
+  .sa-phone-frame{display:none}
+  .siteaudit-case .case-float{display:none}
+  .sa-compare{aspect-ratio:4/5}
+  .sa-compare-section{padding-bottom:95px}
+  .sa-pipeline article{grid-template-columns:44px 1fr;padding:16px}
+  .sa-pipeline article:before{width:36px;height:36px}
+  .sa-pipeline em{display:none}
+  .sa-scroll-page{height:460px}
+  .sa-scroll-page:hover img{transform:translateY(calc(-100% + 460px))}
+  .sa-report-split .sa-shot img{height:520px}
+}
+@media(max-width:480px){
+  .audit-phone{height:46%}
+  .sa-hero-stage{height:420px}
+  .sa-report-frame{height:320px}
+}
+@media(prefers-reduced-motion:reduce){
+  .sa-report-frame,.sa-after-frame,.sa-phone-frame,.sa-shot{transform:none!important;transition:none!important}
+  .sa-scroll-page img{transition:none}
+}

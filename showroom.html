@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive 3D Porsche 718 Cayman GT4 showroom — a real-time web experience by Dimov.">
+  <title>Porsche 718 Cayman GT4 Showroom — Dimov Portfolio</title>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b0c0f">
+<link rel="canonical" href="https://dimov.co.uk/portfolio-site/showroom.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DIMOV">
+<meta property="og:title" content="Porsche 718 Cayman GT4 Showroom — Dimov Portfolio">
+<meta property="og:description" content="Interactive 3D Porsche 718 Cayman GT4 showroom — a real-time web experience by Dimov.">
+<meta property="og:url" content="https://dimov.co.uk/portfolio-site/showroom.html">
+<meta property="og:image" content="https://dimov.co.uk/portfolio-site/assets/img/og/showroom.jpg">
+<meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/showroom.css?v=81">
+  <link rel="preload" href="assets/models/porsche-v2-web.glb?v=178" as="fetch" crossorigin>
+<link rel="stylesheet" href="assets/css/polish.css?v=1">
+</head>
+<body>
+  <main class="showroom-shell">
+    <canvas id="showroom-canvas" aria-label="Interactive 3D sports car"></canvas>
+
+    <header class="showroom-header">
+      <a class="brand" href="index.html" aria-label="Back to portfolio">
+        <span class="brand-mark">D</span>
+        <span class="brand-name">DIMOV<span>.</span></span>
+      </a>
+
+      <div class="header-center" aria-hidden="true">3D / AUTOMOTIVE</div>
+
+      <a class="back-link" href="index.html#work">
+        <span>←</span> Back to portfolio
+      </a>
+    </header>
+
+    <section class="showroom-copy">
+      <div class="eyebrow"><span class="status-dot"></span> REAL-TIME WEBGL EXPERIENCE</div>
+      <p class="project-index">04 / 3D WORK</p>
+      <h1 id="vehicle-title">Porsche<br><em>GT4</em></h1>
+      <p class="lead" id="vehicle-lead">A browser-based 3D showroom built around a Porsche 718 Cayman GT4 - interactive, cinematic and designed to present automotive work in a premium way.</p>
+    </section>
+
+    <aside class="spec-panel glass-panel">
+      <div class="panel-title">VEHICLE SNAPSHOT</div>
+      <dl>
+        <div><dt>Model</dt><dd id="spec-model">718 Cayman GT4</dd></div>
+        <div><dt>Format</dt><dd id="spec-format">GLB</dd></div>
+        <div><dt>Viewer</dt><dd id="spec-viewer">Three.js</dd></div>
+      </dl>
+      <div class="panel-foot"><span></span> Interactive prototype</div>
+    </aside>
+
+    <section class="showroom-controls glass-panel" aria-label="Showroom controls">
+      <div class="control-group finish-control">
+        <span class="control-label">PAINT</span>
+        <div class="swatches" role="group" aria-label="Choose car color">
+          <button class="swatch active" data-mode="default" data-color="#f8f8f4" style="--swatch:#f8f8f4" aria-label="Factory color"></button>
+          <button class="swatch" data-mode="custom" data-color="#d2d7dd" style="--swatch:#d2d7dd" aria-label="Silver"></button>
+          <button class="swatch" data-mode="custom" data-color="#701b28" style="--swatch:#701b28" aria-label="Burgundy"></button>
+          <button class="swatch" data-mode="custom" data-color="#15376c" style="--swatch:#15376c" aria-label="Deep blue"></button>
+          <button class="swatch" data-mode="custom" data-color="#161719" style="--swatch:#161719" aria-label="Black"></button>
+          <button class="swatch" data-mode="custom" data-color="#b9ff66" style="--swatch:#b9ff66" aria-label="Lime green"></button>
+        </div>
+      </div>
+
+      <div class="control-separator"></div>
+      <div class="control-group camera-control">
+        <span class="control-label">CAMERA</span>
+        <div class="camera-buttons">
+          <button data-view="front">01</button>
+          <button data-view="side">02</button>
+          <button data-view="rear">03</button>
+          <button data-view="hero" class="active">04</button>
+        </div>
+      </div>
+
+      <div class="control-separator"></div>
+
+      <button class="rotate-toggle active" id="rotate-toggle" aria-pressed="true">
+        <span class="rotate-icon">↻</span>
+        <span>Auto rotate</span>
+      </button>
+    </section>
+
+    <div class="interaction-hint" aria-hidden="true">
+      <span class="mouse-icon"></span>
+      DRAG TO ORBIT · SCROLL TO ZOOM
+    </div>
+
+    <div class="loading-screen" id="loading-screen">
+      <div class="loading-brand">DIMOV<span>.</span></div>
+      <div class="loading-track"><i></i></div>
+      <div class="loading-text">LOADING CAYMAN GT4</div>
+    </div>
+
+    <noscript>
+      <div class="noscript-message">This 3D showroom needs JavaScript enabled.</div>
+    </noscript>
+  </main>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.178.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.178.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="assets/js/showroom.js?v=178"></script>
+</body>
+</html>
